@@ -15,8 +15,8 @@ Make new user `.ssh` directory, copy existing `authorized_keys` file, and set ow
 ```
 root@host [~]# mkdir /home/john/.ssh
 root@host [~]# cp ~/.ssh/authorized_keys /home/john/.ssh/authorized_keys
-root@host [~]# chown -R /home/john/.ssh john
-root@host [~]# chown -R /home/john/.ssh/* john
+root@host [~]# chown -R john /home/john/.ssh
+root@host [~]# chown -R john /home/john/.ssh/*
 ```
 
 Restart SSH daemon service:
