@@ -70,7 +70,7 @@ Make a new copy of a `sidekiq_` init.d script:
 Edit new file:
 `root@server [~]# nano /etc/init.d/sidekiq_project`
 
-Update the `APP="project"` directive near the top.  The rest can stay the same.
+Update the `APP="project"` and `AS_USR="user"` directive near the top.  The rest can stay the same.
 
 Add new `bash script` to `chkconfig`:
 `root@server [~]# chkconfig --add sidekiq_project`
