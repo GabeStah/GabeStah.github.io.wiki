@@ -10,81 +10,47 @@ root@host [~]# passwd john
 root@host [~]# usermod -g sshusers john
 ```
 
-Login to the new user via the su command:
-
-`root@host [~]# su - john`
-
-Create .ssh directory:
+Make new user `.ssh` directory, copy existing `authorized_keys` file, and set ownership of directory to new user:
 
 ```
-john@host [~]# ls -l
-john@host [~]# mkdir .ssh
+root@host [~]# mkdir /home/john/.ssh
+root@host [~]# cp ~/.ssh/authorized_keys /home/john/.ssh/authorized_keys
+root@host [~]# chown -R /home/john/.ssh john
+root@host [~]# chown -R /home/john/.ssh/* john
 ```
 
-Paste RSA public_key into authorized_keys file:
-
-`john@host [~]# nano ~/.ssh/authorized_keys`
-
-Set appropriate /.ssh permissions:
+Restart SSH daemon service:
 
 ```
-john@host [~]# chmod 700 ~/.ssh
-john@host [~]# chmod 600 ~/.ssh/*
-john@host [~]# ls -ld ~/.ssh & ls -l ~/.ssh
+root@host [~]# service sshd restart
 ```
 
-Restart SSH service.
+**Done!  Now log in as new user.**
 
-Login as new user.
+# Create SSH UserGroup
 
-# New User w/ New SSH Key
+Login to remote server as `root` user.
 
-Copy public key (id_rsa.pub) into clipboard.
-
-Login to remote server as root user.
-
-Add username to AllowGroups directive in /etc/ssh/sshd_config:
-
-`root@host [~]# nano /etc/ssh/sshd_config`
-
-Within sshd_config file:
-
-`AllowGroups sshusers`
-
-Create new user (do not locked (-l) passwd):
+Create new group:
 
 ```
-root@host [~]# adduser john
-root@host [~]# passwd john
+root@host [~]# groupadd developers
 ```
 
-Add new user to sshusers group:
-
-`root@host [~]# usermod -a -G sshusers john`
-
-Login to the new user via the su command:
-
-`root@host [~]# su - john`
-
-Create .ssh directory:
+Add new group to the `AllowGroups` directive in `sshd_config`:
 
 ```
-john@host [~]# ls -l
-john@host [~]# mkdir .ssh
+root@host [~]# nano /etc/ssh/sshd_config
 ```
 
-Paste RSA public_key into authorized_keys file:
+Within the file:
 
-`john@host [~]# nano ~/.ssh/authorized_keys`
-
-Set appropriate /.ssh permissions:
-
-```
-john@host [~]# chmod 700 ~/.ssh
-john@host [~]# chmod 600 ~/.ssh/*
-john@host [~]# ls -ld ~/.ssh & ls -l ~/.ssh
+```bash
+AllowGroups developers
 ```
 
-Restart SSH service.
+Save and restart SSH daemon service if necessary.
 
-Login as new user.
+```
+root@host [~]# service sshd restart
+```
