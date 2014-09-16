@@ -3,7 +3,7 @@
 Login to remote server as `root` and enter the `mysql` environment:
 
 ```
-mysql --user=root mysql
+root@host [~]# mysql --user=root mysql
 ```
 
 Create account(s).  `@localhost` and `@%` combined allow user to connect from any host:
