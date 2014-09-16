@@ -7,7 +7,7 @@ Create new user, generate password, and add to `sshusers` group:
 ```
 root@host [~]# useradd -d /home/john -m john
 root@host [~]# passwd john
-root@host [~]# groupadd -g sshusers john
+root@host [~]# usermod -g sshusers john
 ```
 
 Login to the new user via the su command:
