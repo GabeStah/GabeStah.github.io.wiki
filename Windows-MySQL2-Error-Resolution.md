@@ -1,0 +1,1 @@
+See: https://github.com/brianmario/mysql2/issues/372#issuecomment-35859968
