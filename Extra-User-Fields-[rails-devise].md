@@ -1,4 +1,4 @@
-1. Create a custom `RegistrationsController`, inherited from `Devise::RegistrationsController`:
+* Create a custom `RegistrationsController`, inherited from `Devise::RegistrationsController`:
 
 ```ruby
 class RegistrationsController < Devise::RegistrationsController
@@ -13,12 +13,12 @@ class RegistrationsController < Devise::RegistrationsController
 end
 ```
 
-2. Modify `routes.rb` to ensure `:users` for devise is assigned to new controller:
+* Modify `routes.rb` to ensure `:users` for devise is assigned to new controller:
 
 ```ruby
 devise_for :users, :controllers => { :registrations => "registrations" }
 ```
 
-3. `:sign_up` is for regstration, `:account_update` is for editing.
-4. Fields passed into sanitizer qualify as `Strong Parameters`.
-5. Make necessary edits to `Devise-inherited views`.
+* `:sign_up` is for regstration, `:account_update` is for editing.
+* Fields passed into sanitizer qualify as `Strong Parameters`.
+* Make necessary edits to `Devise-inherited views`.
