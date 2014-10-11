@@ -13,6 +13,12 @@ class RegistrationsController < Devise::RegistrationsController
 end
 ```
 
-2. `:sign_up` is for regstration, `:account_update` is for editing.
-3. Fields passed into sanitizer qualify as `Strong Parameters`.
-4. Make necessary edits to `Devise-inherited views`.
+2. Modify `routes.rb` to ensure `:users` for devise is assigned to new controller:
+
+```ruby
+devise_for :users, :controllers => { :registrations => "registrations" }
+```
+
+3. `:sign_up` is for regstration, `:account_update` is for editing.
+4. Fields passed into sanitizer qualify as `Strong Parameters`.
+5. Make necessary edits to `Devise-inherited views`.
