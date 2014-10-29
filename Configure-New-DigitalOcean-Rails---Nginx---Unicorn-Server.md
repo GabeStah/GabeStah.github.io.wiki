@@ -71,6 +71,15 @@ setgid rails
 env HOME=/home/rails/apps/vcp
 ```
 
+Set default server timezone:
+
+```bash
+$ nano /etc/timezone
+```
+```bash
+America/Los_Angeles
+```
+
 Restart unicorn.
 
 ```bash
