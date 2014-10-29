@@ -61,7 +61,7 @@ $ wget -O /etc/init.d/redis-server https://gist.github.com/lsbardel/257298/raw/d
 
 Generate auto-boot Sidekiq script:
 ```bash
-$ nano /etc/init/sidekiq-vcp.conf https://gist.githubusercontent.com/GabeStah/9502b6b7f5cfa3ed0f74/raw/50eb0f0ad41e6a99dfb3dabf7611b9d7ab3b8000/sidekiq.conf
+$ wget -O /etc/init/sidekiq-vcp.conf https://gist.githubusercontent.com/GabeStah/9502b6b7f5cfa3ed0f74/raw/50eb0f0ad41e6a99dfb3dabf7611b9d7ab3b8000/sidekiq.conf
 ```
 
 Edit the user, group, and app_path:
