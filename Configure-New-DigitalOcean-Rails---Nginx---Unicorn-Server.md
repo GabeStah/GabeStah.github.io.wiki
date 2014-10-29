@@ -70,9 +70,14 @@ setuid rails
 setgid rails
 env HOME=/home/rails/apps/vcp
 ```
+### Configure timezone
+
+Copy to `localtime` file:
+```bash
+$ cp -p /usr/share/zoneinfo/America/Los_Angeles /etc/localtime 
+```
 
 Set default server timezone:
-
 ```bash
 $ nano /etc/timezone
 ```
