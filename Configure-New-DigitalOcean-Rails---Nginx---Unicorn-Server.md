@@ -61,18 +61,19 @@ $ wget -O /etc/init.d/redis-server https://gist.github.com/lsbardel/257298/raw/d
 
 Generate auto-boot Sidekiq script:
 ```bash
-$ wget -O /etc/init.d/sidekiq-vcp https://gist.githubusercontent.com/CD1212/5326706/raw/sidekiq
+$ wget -O /etc/init.d/sidekiq-vcp https://gist.githubusercontent.com/GabeStah/9502b6b7f5cfa3ed0f74/raw/50eb0f0ad41e6a99dfb3dabf7611b9d7ab3b8000/sidekiq.conf
 ```
 
 Update script appropriately:
 ```bash
-$ nano /etc/init.d/sidekiq-vcp
+$ nano /etc/init/sidekiq-vcp.conf https://gist.githubusercontent.com/GabeStah/9502b6b7f5cfa3ed0f74/raw/50eb0f0ad41e6a99dfb3dabf7611b9d7ab3b8000/sidekiq.conf
 ```
-```ruby
-APP="vcp"
-AS_USER="rails"
-APP_DIR="/home/${AS_USER}/apps/${APP}"
-...
+
+Edit the user, group, and app_path:
+```bash
+setuid rails
+setgid rails
+env HOME=/home/rails/apps/vcp
 ```
 
 Restart unicorn.
