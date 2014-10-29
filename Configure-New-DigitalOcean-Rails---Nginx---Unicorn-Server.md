@@ -37,6 +37,44 @@ $ cd ~/apps/vcp
 $ bundle install
 ```
 
+Precompile assets on remote server:
+
+```bash
+~/apps/vcp$ RAILS_ENV=production bundle exec rake assets:precompile
+```
+
+Install Redis:
+```bash
+$ sudo apt-get install redis-server
+$ redis-cli
+```
+Should see output for successful install:
+```bash
+127.0.0.1:6379> 
+127.0.0.1:6379> exit
+```
+
+Generate auto-boot Redis script:
+```bash
+$ wget -O /etc/init.d/redis-server https://gist.github.com/lsbardel/257298/raw/d48b84d89289df39eaddc53f1e9a918f776b3074/redis-server-for-init.d-startup
+```
+
+Generate auto-boot Sidekiq script:
+```bash
+$ wget -O /etc/init.d/sidekiq-vcp https://gist.githubusercontent.com/CD1212/5326706/raw/sidekiq
+```
+
+Update script appropriately:
+```bash
+$ nano /etc/init.d/sidekiq-vcp
+```
+```ruby
+APP="vcp"
+AS_USER="rails"
+APP_DIR="/home/${AS_USER}/apps/${APP}"
+...
+```
+
 Restart unicorn.
 
 ```bash
