@@ -1,4 +1,4 @@
-Login as deploy user (or superuser) to shell.
+Login as root user.
 
 Run kill process command:
 
