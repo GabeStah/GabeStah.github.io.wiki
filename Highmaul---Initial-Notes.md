@@ -34,19 +34,37 @@ We also have the majority of range DPS and healers stacked up near max range, di
 
 #### `Cleave` Management
 
-Notice that there is a position of (2) mixed players directly behind one of the melee stack groups.  These two people will be effectively in control of the **entire `Cleave` process** (and therefore effectively the fight as a whole).  
+Notice that there is a position of (2) ranged players directly behind one of the melee stack groups.  These two people (known as the `Adjustment Pair`) will be effectively in control of the **entire `Cleave` process** and therefore effectively the fight as a whole.
 
-All melee in the raid are split into two even groups (or as even as possible) to form the two `Cleave` Soak groups.  In the event of an odd number of melee, the two non-melee will step into and out of their assigned Soak Group to force `Cleaves` as necessary.
+All melee in the raid are split into two even groups (or as even as possible) to form the two `Cleave` Soak groups.  In addition to the melee split, we'll also have (1) healer permanently stacked in each `Cleave` Group to assist with healing and bump up the number of soakers slightly (this generates more total damage from `Gushing Wounds` but I think is worth it to have in-melee healers).
 
-For example, if we have 7 melee DPS (as our current roster allows), groups will be split with 4 melee in `Cleave` Group A (as seen on the left side of the diagram) and 3 melee in `Cleave` Group B, with (2) ranged also assigned and stacked with Group B (on the right).
+For example, if we have 7 melee DPS (as our current roster allows), groups will be split with 4 melee + 1 healer in `Cleave` Group A (as seen on the left side of the diagram) and 3 melee + ` healer in `Cleave` Group B, with (2) ranged also assigned and stacked with Group B (on the right).
 
 This allows for a simple chain of events to handle `Cleave`:
 
-1. `Cleave` Group A (4 melee) and `Cleave` Group B (5 people) all start the fight stacked up in position.
-2. Once Group B reaches 4 stacks of `Gushing Wounds`, the (2) ranged in the group step back a few yards (or Warlock portal out).
-3. With the (2) ranged out of Group B, Group A now has the higher player count (4 vs. 3) and will receive all `Cleave` attacks.
-4. The (2) ranged immediately step back into Group B melee position when their `Gushing Wounds` stack drops, reverting the balance back in the favor of Group B (5 vs. 4) and repeating the process.
+1. `Cleave` Group A (4 melee + ` healer) and `Cleave` Group B (3 melee + 1 healer + 2 `Adjustment Pair` ranged) all start the fight stacked up in position.
+2. Once Group B reaches 4 stacks of `Gushing Wounds`, the (2) `Adjustment Pair` ranged in the group step back a few yards (or Warlock portal out).
+3. With the `Adjustment Pair` out of Group B, Group A now has the higher player count (5 vs. 4) and will receive all `Cleave` attacks.
+4. The `Adjustment Pair` immediately steps back into Group B melee position when their `Gushing Wounds` stack drops, reverting the balance back in the favor of Group B (6 vs. 5) and repeating the process.
 5. Since `Bounding Cleave` knocks players back and the `Cleave` that follows that can hit players at range, the range group in the far back will always be the majority of total grouped players and thus take the hit.
+
+In the event that our melee DPS distribution is even, the simple solution is to add an extra ranged player to Group A on the non-adjusting side.
+
+To further elaborate, I also noticed that `Gushing Wounds` has specific spell data listed for *Max Targets*:
+
+```
+10 - Raid Finder
+4 - Mythic
+5 - Default
+5 - Heroic
+6 - Normal
+```
+
+Again we'd need to test to be certain, but it's a safe assumption that this means that if `Cleave` hits a group of 10 people for example, `Gushing Wounds` will only be applied to the max target cap of players (~5-6 depending on group size).  
+
+#### 30%/Frenzy
+
+At 30%, The Butcher uses `Frenzy`, increasing damage by 10% and haste by 30%.  This **also** causes `Cleave` to occur 30% faster, or once every ~3.5 seconds instead of 5 seconds.  Strategically, nothing should change once `Frenzy` occurs, but it simply requires that the `Adjustment Pair` of players react that much faster to their changing status of gaining 4-stacks or losing `Gushing Wounds` so an extra `Cleave` does not hit Group A or themselves in Group B.
 
 #### Tanking
 
