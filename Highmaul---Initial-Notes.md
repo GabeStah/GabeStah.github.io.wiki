@@ -16,7 +16,7 @@ Ideally we'll want to send 1 healer plus 4 DPS into the stands as the nearest pl
 
 ### The Butcher (2 tanks)
 
-This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the damage ~300k damage among all targets hit.
+This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the ~300k damage among all targets hit.
 
 `Cleave` also applies [`Gushing Wounds`](http://www.wowhead.com/spell=156152), a physical and stacking DoT that causes **instant death** if a player reaches 5 stacks.
 
