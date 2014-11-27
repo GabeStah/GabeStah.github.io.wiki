@@ -90,5 +90,20 @@ If Tectus is killed while casting `Tectonic Upheaval`, he will split into (2) Sh
 
 From there, if a Shard is killed during `Tectonic Upheaval`, the Shard splits into (4) Motes -- even smaller versions but again with the same abilities.  
 
+#### Basic Adds
+
+While Tectus himself is still active, a handful of smaller adds will emerge frequently.  All should be picked up by the offtank and **faced away** from the raid (due to conal attack of [`Earthen Flechettes`](http://www.wowhead.com/spell=162968)).
+
+The **offtank** that is not tanking Tectus should be *certain* to be the player to soak up [`Gift of Earth`](http://www.wowhead.com/spell=162895) a swirling ability cast by the Night-Twisted Earthwarper.  Allowing this to hit Tectus gives him 10 stacks of [`Accretion`](http://www.wowhead.com/spell=162288) (+50% damage), while instead of the offtank soaks it, the offtank gains [`Petrification`](http://www.wowhead.com/spell=162892) for 30 seconds.  `Petrification` is a minor slow but more importantly, *if Tectus melees the `Petrified` offtank*, Tectus will heal himself ~20% (as well as gain a stack of `Accretion`.
+
 #### Tactics
 
+The simplest method to handle the space we're given in the room without limiting ourselves by spawning poorly-placed Earthen Pillars is to keep the boss toward the middle of the room slightly, but a few seconds before Tectus (or any Shard or Mote) reaches 25 energy, have all the ranged/healers stacks up on the outside wall, ideally on the edge of an already existing Earthen Pillar.  Once the Pillar spawns, we have another X seconds (depending on number of Tectus' active) before the next cast, and are free to move about until that occurs.  **The key is to always be near the walls and existing Earthen Pillars when the next cast occurs.**
+
+Beyond that positional tactic, DPS order should be as follows:
+
+1. Tectus first of course, killing him during second or third `Tectonic Upheaval`, while killing off adds ASAP when they appear.
+2. Split tank both Shards on top of each other to maximize cleave damage, but DPS should **focus** on one single Shard to get it down ASAP.  Ideally we can kill this first shard during the first cast of `Upheaval`.
+3. It seems that the `Upheaval` from the dual Shards is the most dangerous moment of the raid damage, so personal and/or raid cooldowns are best used there.
+4. Once Shard #1 dies, DPS cooldowns/Bloodlust should be blown to kill off the first (4) Motes as quickly as possible.  **This moment is the DPS check, and killing all (4) initial Motes before they begin `Upheaval` will be crucial to our success.**
+5. After the first (4) Motes are dead, we're only left with the remaining (1) Shard, so the process repeats but missing DPS cooldowns for round two on the Motes is not as important with much lower damage potential due to fewer bosses active.
