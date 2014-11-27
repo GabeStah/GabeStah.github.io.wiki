@@ -16,6 +16,8 @@ Ideally we'll want to send 1 healer plus 4 DPS into the stands as the nearest pl
 
 ### The Butcher (2 tanks)
 
+WeakAuras (for `Adjustment Pair` players only): http://voximmortalis.com/wiki/WeakAuras_Highmaul#The_Butcher
+
 This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the ~300k damage among all targets hit.
 
 `Cleave` also applies [`Gushing Wounds`](http://www.wowhead.com/spell=156152), a physical and stacking DoT that causes **instant death** if a player reaches 5 stacks.
@@ -69,3 +71,24 @@ At 30%, The Butcher uses `Frenzy`, increasing damage by 10% and haste by 30%.  T
 #### Tanking
 
 The Butcher has a variety of melee attacks, but the essentials are that he duplicates his melee attacks on one tank to the other via [`Heavy Handed`](http://www.wowhead.com/spell=156135).  [`The Cleaver`](http://www.wowhead.com/spell=156143) attack is particularly important, as it can be avoided using active mitigation/dodge.
+
+### Tectus (2 tanks)
+
+This fight is all about properly positioning the environmental effects that can quickly limit the available space of the room while dealing with ever-multiplying quantities of those effects.
+
+Tectus gains energy over time and upon reaching 100 energy, casts [`Tectonic Upheaval`](http://www.wowhead.com/spell=162475), dealing 300k damage to the raid over 12 seconds and healing Tectus by ~20% after completion.
+
+[`Earthen Pillar`](http://www.wowhead.com/spell=162518) is probably the most important ability in the fight and is used when Tectus (or a copy) reaches 25 energy (while gaining energy, not while losing it).  `Earthen Pillar` creates a giant circle on the ground near ranged players and after a few seconds, a rock pillar emerges at that location, killing anyone in that area and most importantly, **closing off that area for the remainder of the encounter.**
+
+[`Fracture`](http://www.wowhead.com/spell=163214) is a smaller version of `Earthen Pillar`, but is only a temporary spike under a player and does not permanently alter the layout of the room.
+
+[`Crystalline Barrage`](http://www.wowhead.com/spell=162346) targets a random ranged(?) member, causing a line of pink clouds to emerge from Tectus and move toward the player.  Anyone standing in it takes heavy damage per second.  **However**, to reduce the area of the room covered in clouds at any given time, it may be worth testing if the player targeted by `Crystalline Barrage` can rush forward nearly into melee range next to the boss and **stand in place inside the cloud**.  *If* the cloud damage doesn't duplicate itself, it may be easier to heal that player through the damage than to cover a lot of the room with cloud and potentially see misc players taking hits from it instead.
+
+#### Tectus > Shards > Motes
+
+If Tectus is killed while casting `Tectonic Upheaval`, he will split into (2) Shards -- smaller albeit weaker versions of himself with the same abilities.
+
+From there, if a Shard is killed during `Tectonic Upheaval`, the Shard splits into (4) Motes -- even smaller versions but again with the same abilities.  
+
+#### Tactics
+
