@@ -8,7 +8,7 @@ Kargath is a very basic introductory fight that only has a handful of mechanics 
 
 `Pits` around the room should simply be avoided.
 
-Frequently spawns `Fire Pillars` around the room that deal heavy damage if touched.
+Frequently spawned `Fire Pillars` around the room deal heavy damage if touched.
 
 Occasionally `Fixates` a random ranged member and [rushes](http://www.wowhead.com/spell=158986) toward the player, dealing massive damage to any player he touches on the way.  The player **targeted** by `Fixate` should kite Kargath *through* a `Fire Pillar`, breaking the fixate and returning him to the tanks.
 
