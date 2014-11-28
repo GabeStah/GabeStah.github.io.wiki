@@ -107,3 +107,49 @@ Beyond that positional tactic, DPS order should be as follows:
 3. It seems that the `Upheaval` from the dual Shards is the most dangerous moment of the raid damage, so personal and/or raid cooldowns are best used there.
 4. Once Shard #1 dies, DPS cooldowns/Bloodlust should be blown to kill off the first (4) Motes as quickly as possible.  **This moment is the DPS check, and killing all (4) initial Motes before they begin `Upheaval` will be crucial to our success.**
 5. After the first (4) Motes are dead, we're only left with the remaining (1) Shard, so the process repeats but missing DPS cooldowns for round two on the Motes is not as important with much lower damage potential due to fewer bosses active.
+
+### Brackenspore (2 tanks)
+
+This fight has a reasonable number of moving parts, but is primarily about handling creep spread, interrupting Flesh-Eaters throughout, and efficiently swapping DPS targets throughout the encounter.
+
+#### Fungus
+
+* Mind Fungus - Priority target for DPS.  Casts a massive haste debuff.
+* Spore Shooter - Priority target for ranged DPS.  Targets random player with [`Spore Shot`](http://www.wowhead.com/spell=160180), dealing moderate damage in a small radius around that player.  Stay away from others if targeted.
+* Fungal Flesh-Eater - Big off-tank mob that deals increasing damage the longer it remains alive.  Most importantly, casts [`Decay`](http://www.wowhead.com/spell=160013) every ~10 seconds, requiring precise interrupts.  Failing to interrupt even one `Decay` could mean a wipe, as the damage starts at around 160k to the raid and increases as the Fungal Flesh-Eater gains stacks of [`Flesh-Eater`](http://www.wowhead.com/spell=159972).
+
+#### Mushrooms
+
+* Living Mushroom - Once healed to full, provides massive healing per second to players within 20 yards.  The Mushroom's health will decay rapidly once fully healed, so eventually it must be left to die completely.
+* Rejuvenating Mushroom - Also once fully healed, provides 30% haste and 5,000 mana per sec regen within 20 yards.
+
+#### Creeping Moss
+
+Throughout the fight, patches of [`Creeping Moss`](http://www.wowhead.com/spell=163590) will appear randomly around the room and begin to spread and grow rapidly, dealing damage/slowing players that touch it and healing enemies within it as well.
+
+Similar to the Dreadflame mechanic from Heroic Ragnaros, `Creeping Moss` can be destroyed by a couple people that are utilizing the [`Flamethrower`](http://www.wowhead.com/spell=163663) special ability.
+
+**Staying on top of new `Creeping Moss` spawns and destroying the patches quickly before it spreads is probably the most important aspect of this encounter.**  Due to the high movement involved in this job, this is best suited for players with strong mobility (Hunters and Monks come to mind).
+
+We'll have to test it to determine the intricacies, but there is a special energy bar associated with using the Flamethrower, and if the energy is maxed out, a 10-second cooldown is incurred.  There is likely a happy medium of use to prevent totally maxing the energy accidentally.
+
+#### Tanking
+
+Tank swaps should occur between the boss and the currently active Flesh-Eater after the Brackenspore tank reaches **5 stacks** of [`Rot`](http://www.wowhead.com/spell=163241).
+
+Additionally, the boss himself uses a very dangerous ability called [`Necrotic Breath`](http://www.wowhead.com/spell=159220) on the tank (and anyone in front, so watch the facing) that deals ~50k nature damage per second and most importantly, reduces healing on the tank during that 5-second period by 99%.  **Tanks and Healers: This means absorb effects should be cast in the 2-second CAST TIME before the breath hits, and otherwise cooldowns should be used on the tank to mitigate damage.**
+
+#### Infesting Spores
+
+Every ~90 seconds (when the boss reaches full energy), he will cast [`Infesting Spores`](http://www.wowhead.com/spell=163242), a 10-second channel that stacks a 3-second DoT on the raid that deals 4,000 damage per second (per stack).  Thus the total unmitigated damage is **300,000** including the damage as the buff is stacking up plus the final two ticks at the maximum 10-stack: 
+```
+n+2n+3n...+xn = nx(x+1)/2
+thus
+4000*10(10+1)/2 + 4000*10*2 = 300,000
+```
+
+There are two possible methods to deal with this ability:
+
+The first is simply to heal through the damage and use cooldowns for survival.  Given our skill level and the difficulty, this shouldn't be an issue.
+
+The second option (which I suspect will be utilized for Mythics where the per-tick damage goes up to 7,000 and thus total damage is 525k) would be to take advantage of the **Living Mushroom** activation by saving a Mushroom until just before the boss reaches full energy, spamming it up to full health, and triggering the massive healing that it provides for everyone within 20 yards.
