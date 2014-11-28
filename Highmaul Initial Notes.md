@@ -42,15 +42,15 @@ We also have the majority of range DPS and healers stacked up near max range, di
 
 #### `Cleave` Management
 
-Notice the position of (2) ranged players directly behind one of the melee stack groups.  These two people (known as the `Adjustment Pair`) will be effectively in control of the **entire `Cleave` process** and therefore effectively the fight as a whole.
+Notice the position of (2) ranged players directly behind one of the melee stack groups.  These two people (known as the `Adjustment Pair`) will be effectively in control of the **entire `Cleave` process** and therefore the fight as a whole.
 
-All melee in the raid are split into two even groups (or as even as possible) to form the two `Cleave` Soak groups.  In addition to the melee split, we'll also have (1) healer permanently stacked in each `Cleave` Group to assist with healing and bump up the number of soakers slightly (this generates more total damage from `Gushing Wounds` but I think is worth it to have in-melee healers).
+All melee in the raid are split into two even groups (or as even as possible) to form the two `Cleave Soak` groups.  In addition to the melee split, we'll also have (1) healer permanently stacked in each `Cleave Group` to assist with healing and bump up the number of soakers slightly (this generates more total damage from `Gushing Wounds` but I think is worth it to have in-melee healers).
 
-For example, if we have 7 melee DPS (as our current roster allows), groups will be split with 4 melee + 1 healer in `Cleave` Group A (as seen on the left side of the diagram) and 3 melee + ` healer in `Cleave` Group B, with (2) ranged also assigned and stacked with Group B (on the right).
+For example, if we have 7 melee DPS (as our current roster allows), groups will be split with 4 melee + 1 healer in `Cleave Group A` (as seen on the left side of the diagram) and 3 melee + 1 healer in `Cleave Group B`, with (2) ranged also assigned and stacked with Group B (on the right).
 
 This allows for a simple chain of events to handle `Cleave`:
 
-1. `Cleave` Group A (4 melee + ` healer) and `Cleave` Group B (3 melee + 1 healer + 2 `Adjustment Pair` ranged) all start the fight stacked up in position.
+1. `Cleave Group A` (4 melee + 1 healer) and `Cleave Group B` (3 melee + 1 healer + 2 `Adjustment Pair` ranged) all start the fight stacked up in position.
 2. Once Group B reaches 4 stacks of `Gushing Wounds`, the (2) `Adjustment Pair` ranged in the group step back a few yards (or Warlock portal out).
 3. With the `Adjustment Pair` out of Group B, Group A now has the higher player count (5 vs. 4) and will receive all `Cleave` attacks.
 4. The `Adjustment Pair` immediately steps back into Group B melee position when their `Gushing Wounds` stack drops, reverting the balance back in the favor of Group B (6 vs. 5) and repeating the process.
@@ -102,7 +102,7 @@ From there, if a Shard is killed during `Tectonic Upheaval`, the Shard splits in
 
 While Tectus himself is still active, a handful of smaller adds will emerge frequently.  All should be picked up by the offtank and **faced away** from the raid (due to conal attack of [`Earthen Flechettes`](http://www.wowhead.com/spell=162968)).
 
-The **offtank** that is not tanking Tectus should be *certain* to be the player to soak up [`Gift of Earth`](http://www.wowhead.com/spell=162895) a swirling ability cast by the Night-Twisted Earthwarper.  Allowing this to hit Tectus gives him 10 stacks of [`Accretion`](http://www.wowhead.com/spell=162288) (+50% damage), while instead of the offtank soaks it, the offtank gains [`Petrification`](http://www.wowhead.com/spell=162892) for 30 seconds.  `Petrification` is a minor slow but more importantly, *if Tectus melees the `Petrified` offtank*, Tectus will heal himself ~20% (as well as gain a stack of `Accretion`.
+The **offtank** that is not tanking Tectus should be *certain* to be the player to soak up [`Gift of Earth`](http://www.wowhead.com/spell=162895) a swirling ability cast by the Night-Twisted Earthwarper.  Allowing this to hit Tectus gives him 10 stacks of [`Accretion`](http://www.wowhead.com/spell=162288) (+50% damage). On the other hand if the offtank soaks it, the offtank gains [`Petrification`](http://www.wowhead.com/spell=162892) for 30 seconds.  `Petrification` is a minor slow but more importantly, *if Tectus melees the `Petrified` offtank*, Tectus will heal himself ~20% (as well as gain a stack of `Accretion`.
 
 #### Tactics
 
@@ -114,11 +114,11 @@ Beyond that positional tactic, DPS order should be as follows:
 2. Split tank both Shards on top of each other to maximize cleave damage, but DPS should **focus** on one single Shard to get it down ASAP.  Ideally we can kill this first shard during the first cast of `Upheaval`.
 3. It seems that the `Upheaval` from the dual Shards is the most dangerous moment of the raid damage, so personal and/or raid cooldowns are best used there.
 4. Once Shard #1 dies, DPS cooldowns/Bloodlust should be blown to kill off the first (4) Motes as quickly as possible.  **This moment is the DPS check, and killing all (4) initial Motes before they begin `Upheaval` will be crucial to our success.**
-5. After the first (4) Motes are dead, we're only left with the remaining (1) Shard, so the process repeats but missing DPS cooldowns for round two on the Motes is not as important with much lower damage potential due to fewer bosses active.
+5. After the first (4) Motes are dead, we're only left with the remaining (1) Shard, so the process repeats but missing DPS cooldowns for round two on the Motes is not as important with much lower damage potential due to fewer active bosses.
 
 ### Brackenspore
 
-This fight has a reasonable number of moving parts, but is primarily about handling creep spread, interrupting Flesh-Eaters throughout, and efficiently swapping DPS targets throughout the encounter.
+This fight has a reasonable number of moving parts, but is primarily about handling creep spread, interrupting Flesh-Eaters throughout, and efficiently swapping DPS targets during the encounter.
 
 ***
 
@@ -176,7 +176,7 @@ Tank swapping **does not** seem necessary from what I can tell, so long as the P
 
 33 Energy - Casts [`Whirlwind`](http://www.wowhead.com/spell=157943) with a fairly large radius.  Phemos may(?) be mobile during this time as well, requiring the Phemos tank to soak the damage (and thus debuffs).  Everyone else should obviously just stay away.
 
-66 Energy - Casts [`Enfeebling Roar`](http://www.wowhead.com/spell=158026), requiring most of the raid to be stacked up the debuff effectiveness across all players within 20 yards.  **@Tanks::** This ability has about a 3-second cast time, so if possible it may be worthwhile to have the Phemos tank dash away, out of the 20-yard range, before this ability hits.  Given that the next major ability from Phemos is one where we want him in the corner, moving in that direction may be ideal, as avoiding this debuff means avoiding a 10-20% damage taken debuff for the next 10-20 seconds.
+66 Energy - Casts [`Enfeebling Roar`](http://www.wowhead.com/spell=158026), requiring most of the raid to be stacked up and spread the debuff effectiveness across all players within 20 yards.  **@Tanks::** This ability has about a 3-second cast time, so if possible it may be worthwhile to have the Phemos tank dash away, out of the 20-yard range, before this ability hits.  Given that the next major ability from Phemos is one where we want him in the corner, moving in that direction may be ideal, as avoiding this debuff means avoiding a 10-20% damage taken debuff for the next 10-20 seconds.
 
 100 Energy - Throws both his weapons to the ground, one directly ahead of him and one directly behind approximately 15 yards in either direction.  These weapons remain stationary and unleash waves of [`Blaze`](http://www.wowhead.com/spell=158241) fire that travel around the room.
 
@@ -190,9 +190,9 @@ Since the weapons are thrown out at a known time (100 energy on Phemos) *and* th
 
 100 Energy - Casts [`Pulverize`](http://www.wowhead.com/spell=158385), which is a series of three increasing attacks.
 
-Pulverize #1: Deals damage to players within 3 yards of any other player.  **Spread out for this first cast.**
-Pulverize #2: Drops a few rocks from the ceiling.
-Pulverize #3: Drops a one huge rock, dealing more damage the closer to the impact a player is.
+* Pulverize #1: Deals damage to players within 3 yards of any other player.  **Spread out for this first cast.**
+* Pulverize #2: Drops a few rocks from the ceiling.
+* Pulverize #3: Drops a one huge rock, dealing more damage the closer to the impact a player is.
 
 #### Boss Distance & Kill Priority
 
@@ -200,5 +200,3 @@ If the bosses are moved ~15+ yards apart, they will begin to gain increasing has
 
 * When Phemos gains 33 Energy and uses Whirlwind, then obviously the Pol tank will need to be out of range of that.
 * When Phemos gains 100 Energy and uses his weapon throw, then the Phemos tank will need to have pulled Phemos away into the corner.  We could technically move Pol with Phemos during this setup period for Phemos' weapon throw, but it seems more hassle then it's worth.
-
-### Ko'ragh
