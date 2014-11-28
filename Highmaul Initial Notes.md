@@ -153,3 +153,38 @@ There are two possible methods to deal with this ability:
 The first is simply to heal through the damage and use cooldowns for survival.  Given our skill level and the difficulty, this shouldn't be an issue.
 
 The second option (which I suspect will be utilized for Mythics where the per-tick damage goes up to 7,000 and thus total damage is 525k) would be to take advantage of the **Living Mushroom** activation by saving a Mushroom until just before the boss reaches full energy, spamming it up to full health, and triggering the massive healing that it provides for everyone within 20 yards.
+
+### Twin Ogron (2 tanks)
+
+This fight looks incredibly simple, with only a handful of mechanics revolving around the energy levels of the Twin Ogron.
+
+Tank swapping **does not** seem necessary from what I can tell, so long as the Phemos tank avoids `Shield Bash` & `Shield Charge` from Pol, and the Pol tank avoids `Whirlwind` from Phemos.
+
+#### Phemos
+
+33 Energy - Casts [`Whirlwind`](http://www.wowhead.com/spell=157943) with a fairly large radius.  Phemos may(?) be mobile during this time as well, requiring the Phemos tank to soak the damage (and thus debuffs).  Everyone else should obviously just stay away.
+
+66 Energy - Casts [`Enfeebling Roar`](http://www.wowhead.com/spell=158026), requiring most of the raid to be stacked up the debuff effectiveness across all players within 20 yards.  **@Tanks::** This ability has about a 3-second cast time, so if possible it may be worthwhile to have the Phemos tank dash away, out of the 20-yard range, before this ability hits.  Given that the next major ability from Phemos is one where we want him in the corner, moving in that direction may be ideal, as avoiding this debuff means avoiding a 10-20% damage taken debuff for the next 10-20 seconds.
+
+100 Energy - Throws both his weapons to the ground, one directly ahead of him and one directly behind approximately 15 yards in either direction.  These weapons remain stationary and unleash waves of [`Blaze`](http://www.wowhead.com/spell=158241) fire that travel around the room.
+
+Since the weapons are thrown out at a known time (100 energy on Phemos) *and* they are thrown based on his **position and facing**, the flames can largely be avoided by moving the boss into a cubby in the room prior to 100 energy and facing him parallel to the wall (his left or ride side against the wall essentially).
+
+#### Pol
+
+33 Energy - Casts [`Shield Charge`](http://www.wowhead.com/spell=158136), rushing toward a random raid member after a short wind-up period, dealing damage based on distance traveled.  Everyone should watch the boss to see where he's charging and sidestep heavily during this period.
+
+66 Energy - Casts [`Interrupting Shout`](http://www.wowhead.com/spell=158102), dealing moderate damage but more importantly interrupting and silencing for 6 seconds if a player is casting at the time.
+
+100 Energy - Casts [`Pulverize`](http://www.wowhead.com/spell=158385), which is a series of three increasing attacks.
+
+Pulverize #1: Deals damage to players within 3 yards of any other player.  **Spread out for this first cast.**
+Pulverize #2: Drops a few rocks from the ceiling.
+Pulverize #3: Drops a one huge rock, dealing more damage the closer to the impact a player is.
+
+#### Boss Distance & Kill Priority
+
+If the bosses are moved ~15+ yards apart, they will begin to gain increasing haste based on that distance.  It seems that the bosses are safe to be kept on top of each other in nearly all circumstances, except for during two specific abilities:
+
+* When Phemos gains 33 Energy and uses Whirlwind, then obviously the Pol tank will need to be out of range of that.
+* When Phemos gains 100 Energy and uses his weapon throw, then the Phemos tank will need to have pulled Phemos away into the corner.  We could technically move Pol with Phemos during this setup period for Phemos' weapon throw, but it seems more hassle then it's worth.
