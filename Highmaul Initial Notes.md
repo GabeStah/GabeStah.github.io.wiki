@@ -42,7 +42,7 @@ We also have the majority of range DPS and healers stacked up near max range, di
 
 #### `Cleave` Management
 
-Notice that there is a position of (2) ranged players directly behind one of the melee stack groups.  These two people (known as the `Adjustment Pair`) will be effectively in control of the **entire `Cleave` process** and therefore effectively the fight as a whole.
+Notice the position of (2) ranged players directly behind one of the melee stack groups.  These two people (known as the `Adjustment Pair`) will be effectively in control of the **entire `Cleave` process** and therefore effectively the fight as a whole.
 
 All melee in the raid are split into two even groups (or as even as possible) to form the two `Cleave` Soak groups.  In addition to the melee split, we'll also have (1) healer permanently stacked in each `Cleave` Group to assist with healing and bump up the number of soakers slightly (this generates more total damage from `Gushing Wounds` but I think is worth it to have in-melee healers).
 
