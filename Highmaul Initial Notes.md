@@ -1,5 +1,9 @@
 ### Kargath Bladefist (2 tanks)
 
+Kargath is a very basic introductory fight that only has a handful of mechanics to deal with and should be generally very simple.
+
+***
+
 [`Impale`](http://www.wowhead.com/spell=159113) is cast on the current tank, dealing heavy damage over 8 seconds and applying the [`Open Wounds`](http://beta.wowhead.com/spell=159178) debuff, forcing tank swaps.
 
 `Pits` around the room should simply be avoided.
@@ -16,9 +20,11 @@ Ideally we'll want to send 1 healer plus 4 DPS into the stands as the nearest pl
 
 ### The Butcher (2 tanks)
 
+This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the ~300k damage among all targets hit.
+
 WeakAuras (for `Adjustment Pair` players only): http://voximmortalis.com/wiki/WeakAuras_Highmaul#The_Butcher
 
-This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the ~300k damage among all targets hit.
+***
 
 `Cleave` also applies [`Gushing Wounds`](http://www.wowhead.com/spell=156152), a physical and stacking DoT that causes **instant death** if a player reaches 5 stacks.
 
@@ -74,7 +80,9 @@ The Butcher has a variety of melee attacks, but the essentials are that he dupli
 
 ### Tectus (2 tanks)
 
-This fight is all about properly positioning the environmental effects that can quickly limit the available space of the room while dealing with ever-multiplying quantities of those effects.
+Tectus requires proper positioning of environmental effects that can quickly limit the available space of the room while dealing with ever-multiplying quantities of those effects due to the `Shattering` effect, causing multiple Tectus clones to spawn throughout the encounter.
+
+***
 
 Tectus gains energy over time and upon reaching 100 energy, casts [`Tectonic Upheaval`](http://www.wowhead.com/spell=162475), dealing 300k damage to the raid over 12 seconds and healing Tectus by ~20% after completion.
 
@@ -111,6 +119,8 @@ Beyond that positional tactic, DPS order should be as follows:
 ### Brackenspore (2 tanks)
 
 This fight has a reasonable number of moving parts, but is primarily about handling creep spread, interrupting Flesh-Eaters throughout, and efficiently swapping DPS targets throughout the encounter.
+
+***
 
 #### Fungus
 
@@ -160,6 +170,8 @@ This fight looks incredibly simple, with only a handful of mechanics revolving a
 
 Tank swapping **does not** seem necessary from what I can tell, so long as the Phemos tank avoids `Shield Bash` & `Shield Charge` from Pol, and the Pol tank avoids `Whirlwind` from Phemos.
 
+***
+
 #### Phemos
 
 33 Energy - Casts [`Whirlwind`](http://www.wowhead.com/spell=157943) with a fairly large radius.  Phemos may(?) be mobile during this time as well, requiring the Phemos tank to soak the damage (and thus debuffs).  Everyone else should obviously just stay away.
@@ -188,3 +200,5 @@ If the bosses are moved ~15+ yards apart, they will begin to gain increasing has
 
 * When Phemos gains 33 Energy and uses Whirlwind, then obviously the Pol tank will need to be out of range of that.
 * When Phemos gains 100 Energy and uses his weapon throw, then the Phemos tank will need to have pulled Phemos away into the corner.  We could technically move Pol with Phemos during this setup period for Phemos' weapon throw, but it seems more hassle then it's worth.
+
+### Ko'ragh
