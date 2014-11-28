@@ -1,4 +1,4 @@
-### Kargath Bladefist (2 tanks)
+### Kargath Bladefist
 
 Kargath is a very basic introductory fight that only has a handful of mechanics to deal with and should be generally very simple.
 
@@ -18,7 +18,7 @@ Infrequently uses [`Chain Hurl`](http://www.wowhead.com/spell=159947), which cau
 
 Ideally we'll want to send 1 healer plus 4 DPS into the stands as the nearest player to Kargath after `Chain Hurl`.  That Crowd Group will circulate around the stands, killing the enemies up top (careful of the bombs placed on the ground when they die) until all are dead.  **Taking too long to kill an agroed audience member can cause a player to be thrown back down below, so burst stuff down quickly!**
 
-### The Butcher (2 tanks)
+### The Butcher
 
 This entire encounter is all about the frequent use of [`Cleave`](http://www.wowhead.com/spell=156152) on the largest group of melee-range players, splitting the ~300k damage among all targets hit.
 
@@ -78,7 +78,7 @@ At 30%, The Butcher uses `Frenzy`, increasing damage by 10% and haste by 30%.  T
 
 The Butcher has a variety of melee attacks, but the essentials are that he duplicates his melee attacks on one tank to the other via [`Heavy Handed`](http://www.wowhead.com/spell=156135).  [`The Cleaver`](http://www.wowhead.com/spell=156143) attack is particularly important, as it can be avoided using active mitigation/dodge.
 
-### Tectus (2 tanks)
+### Tectus
 
 Tectus requires proper positioning of environmental effects that can quickly limit the available space of the room while dealing with ever-multiplying quantities of those effects due to the `Shattering` effect, causing multiple Tectus clones to spawn throughout the encounter.
 
@@ -116,7 +116,7 @@ Beyond that positional tactic, DPS order should be as follows:
 4. Once Shard #1 dies, DPS cooldowns/Bloodlust should be blown to kill off the first (4) Motes as quickly as possible.  **This moment is the DPS check, and killing all (4) initial Motes before they begin `Upheaval` will be crucial to our success.**
 5. After the first (4) Motes are dead, we're only left with the remaining (1) Shard, so the process repeats but missing DPS cooldowns for round two on the Motes is not as important with much lower damage potential due to fewer bosses active.
 
-### Brackenspore (2 tanks)
+### Brackenspore
 
 This fight has a reasonable number of moving parts, but is primarily about handling creep spread, interrupting Flesh-Eaters throughout, and efficiently swapping DPS targets throughout the encounter.
 
@@ -164,7 +164,7 @@ The first is simply to heal through the damage and use cooldowns for survival.  
 
 The second option (which I suspect will be utilized for Mythics where the per-tick damage goes up to 7,000 and thus total damage is 525k) would be to take advantage of the **Living Mushroom** activation by saving a Mushroom until just before the boss reaches full energy, spamming it up to full health, and triggering the massive healing that it provides for everyone within 20 yards.
 
-### Twin Ogron (2 tanks)
+### Twin Ogron
 
 This fight looks incredibly simple, with only a handful of mechanics revolving around the energy levels of the Twin Ogron.
 
