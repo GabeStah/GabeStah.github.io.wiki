@@ -247,7 +247,7 @@ Initially only (1) `Overflowing Energy` bomb will spawn at a time, but as the fi
 
 ### Expel Magic Abilities
 
-While Ko'ragh is doing his normal stuff, he'll cast a variety of Expel Magic abilities.  As far as I can tell, these abilities **do not** seem to have a rotational order, but instead seem to have individual "soft cooldowns" whereby some abilities are cast far from frequently than others.
+While Ko'ragh is doing his normal stuff, he'll cast a variety of Expel Magic abilities.  As far as I can tell, these abilities **do not** seem to have a rotational order, but instead seem to have individual "soft cooldowns" whereby some abilities are cast far more frequently than others.
 
 Roughly in order of commonality (most to least):
 
