@@ -241,6 +241,8 @@ Throughout the fight, small green circles will appear in random locations around
 
 In this case, standing **inside** `Overflowing Energy` deals around 1.5 million damage to that individual and **IS NOT REDUCED BY IMMUNITIES OR DAMAGE REDUCTIONS.**  If no player is standing inside an [`Overflowing Energy`](http://www.wowhead.com/spell=173029) when it lands, it instead deals around 68k (?) damage to the entire raid (Note: The actual raid damage dealt is unconfirmed, as the mined spell data is very mixed, but the best guess is ~68k for Heroic and likely upwards of 100k for Mythic.)
 
+Note: This theory needs verification and testing, but it **seems** to me that the `Overflowing Energy` bombs cease to fall during the 20-second `Recharge` period while the boss is in the middle of the room (that is, the bombs stop falling and are stationary at that time).  **If** this is the case, it may impact our chosen method for dealing with `Anomalies` (as seen below).
+
 Initially only (1) `Overflowing Energy` bomb will spawn at a time, but as the fight progresses, soon more and more bombs will appear simultaneously.  Since the only method for **soaking** a bomb is to have a player with an active `Nullification Barrier` inside, the entire goal of this mechanic is to push through the boss' `Barrier` quickly, create a new player-bound `Barrier` of our own, and repeat this process rapidly, creating more and more raid members capable of soaking `Overflowing Energy`.
 
 ### Expel Magic Abilities
