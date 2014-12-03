@@ -296,3 +296,101 @@ A) Whether the tank can survive the damage of all those adds beating on him for 
 B) Whether the boss will cast a new `Expel Magic: Arcane` on the **other** tank that is dealing with the boss too quickly after the `Recharge` phase ends, thus requiring a tank swap before the add tank is done dealing with said adds.
 
 I'd prefer to try the second method as it will allow us to spend our `Recharge` phase period dealing heavy damage to the boss while no `Barrier` is active, but we'll need to test those unknown caveats to see if it's viable.
+
+### Imperator Mar'gok
+
+This encounter focuses on a handful of unique abilities used throughout the fight that become **modified** in some way based on the particular Phase that is active at the time.  Phase modifications alter the abilities in minor ways but in some cases, force entirely different techniques to handle.
+
+Mar'gok has approximately (4) Phases and (2) Intermissions, so I'll just briefly go through each and talk about the differences as the fight progresses.
+
+#### Phase 1 (100% - 90% HP)
+
+This is the Phase where we see all the Normal versions of his basic abilities.
+
+Mar'gok casts [`Arcane Wrath'] which applies the [`Branded`](http://www.wowhead.com/spell=156225) debuff to a random raid member and is easily the most interesting and unique ability in the fight.  After 4 seconds, `Branded` will expire and deal ~74k damage to the afflicted player.  The `Branded` debuff will then **jump** to the nearest player within 200 yards and apply `Branded` to that new player, but with an additional stack of the debuff.
+
+Each time `Branded` jumps and gains a stack, two things occur:
+
+A) The damage dealt upon expiration is **increased** by 25%.
+B) The distance the debuff will search for a new jump target is reduced by 50%.
+
+Therefore, we can illustrate the basic pattern of standard `Branded` damage and jump distances as follows:
+
+[table=head]Stack|Time (sec)|Damage|Max Jump Distance
+1|4|74,000|200
+2|8|92,500|100
+3|12|111,000|50
+4|16|129,500|25
+5|20|148,000|13
+6|24|166,500|6
+7|28|185,000|3
+8|32|203,500|2
+9|36|222,000|1
+10|40|240,500|0[/table]
+
+So the table shows that the first stack applied (to the initial target) will deal 74k damage and travel 200 yards maximum to find the next nearest target.  After 1 jump, we're down to 100 yards and 92.5k damage, then 111k damage and 50 yards max after jump #2, and so on.
+
+**Management:** While I considered some strange assigned location positions to allow players that are dealing with this to remain stationary and plan on a specific number of jumps every time, the fact that this ability becomes modified in the future means we should use something that is simple, repeatable, and **does not** require specific areas of the room (indicated by markers) to be utilized.
+
+Therefore, I think the simplest method to deal with `Branded` is to create a **Buddy System**:
+
+1. When `Branded` is first applied to a random raid member, that raid member runs out from the raid 25+ yards or so, just to create some distance and visually simplify things.
+2. Simultaneously, (2) other predetermined Brand Buddy players (ideally a healer with high movement capability and one ranged DPS with innate damage reduction) will move out with the `Branded` player.
+3. These (2) Brand Buddies will stack up on the initial `Branded` target player until the initial 4 seconds pass and the first jump occurs, placing the debuff on one of the (2) Buddies.
+4. From then on, the (2) Brand Buddies stay stacked in the 25-yard out position and allow the `Branded` debuff to jump back and forth between them as it gains stacks but simultaneously reduces the max distance traveled.
+5. After 4-5 jumps (when the debuff reaches stack #4 or #5) and it is on the predetermined healer with high movement, that player will break away from the group while the other Buddy partner is free to move back into the raid group.
+6. The healer Buddy with 4-5 stacks rushes to get well out of 25 yards from the raid to ensure the debuff doesn't accidentally pass once again.
+
+That's it.  All players involved, including the (2) Brand Buddies are free, to move back into the raid group and resume normal actions until a new `Branded` is applied and the process repeats anew.
+
+[hr][/hr]
+[`Force Nova`](http://www.wowhead.com/spell=157349) is cast by Mar'gok and emanates outward from him, dealing damage to players that touch the edge.  
+
+**Management**: Everyone should RUN THROUGH (or jump/Blink/Leap over if possible) the wave, rather than try to avoid it entirely.
+
+[`Destructive Resonance`](http://www.wowhead.com/spell=156467) will spawn an arcane mine at a random player's location that activates after a brief period.  If stepped on after activation, deals heavy damage to the player and debuffs that player causing them to take damage extra Arcane damage and be stunned when taking said Arcane damage.
+
+**Management**: There are two methods we can try that seem plausible.
+
+A) Since the mines have a limited duration (1 minute), we can simply avoid triggering them and do our best to position them properly.  This means stacking up most ranged raid members along walls or otherwise near existing mines, such that a new spawn will limit the amount of space taken up by these deadly areas.
+
+B) The other option is to clear them purposefully using specified raid members with personal cooldowns.  Because there are numerous sources of miscellaneous arcane damage during the fight, I **DO NOT** think this will be the ideal method, but it's worth noting that it's a possibility (and something that may be required come Mythic).
+
+[hr][/hr]
+[`Mark of Chaos`](http://www.wowhead.com/spell=158605) is applied to the active tank and essentially turns the tank into a living bomb that will explode after 8 seconds, hitting anyone within 35 yards.
+
+**Management:** The simple answer is to ensure a tank swap occurs when this is applied and the afflicted tank runs away from the raid in the **OPPOSITE** direction to where the Brand Buddies are dealing with `Branded`.  This should give a good half of the room for the afflicted tank to move toward at any given time.
+
+[hr][/hr]
+`Arcane Aberrations` will spawn infrequently from the edge of the room and while alive will deal a small amount of pulsing Arcane damage to the raid.
+
+**Management**: The simplest method should be to have the offtank quickly pull the add into melee range and have DPS cleave it down.  There **may** be scenarios where we'll wish to focus primary DPS on these adds rather than simply cleave it down, based on the other mechanics (and therefore damage output) we're dealing with at the time.
+
+#### Phase 2 (90% - 60% HP)
+
+When this phase begins, Mar'gok activates the [`Displacement`](http://www.wowhead.com/spell=158013) rune which modifies all his normal abilities as follows.
+
+When `Branded: Displacement` is applied to a player, he or she will now see a 10-yard radius ring around their location (that only they can see) that prevents that player from physically moving outside of that ring.
+
+**Management**: Mechanically the jumping and damage of work the same as the standard `Branded` ability, but since afflicted players can only move within a 10-yard radius circle, the (2) Branded Buddies will need to use a slowly moving "leap-frog" technique to push themselves further out of the room over time.  If done properly, once the stack reaches the aforementioned 4-5 stacks and they are far enough apart, the non-afflicted Buddy can move back into the raid quickly while the other Buddy stays at max distance inside his or her circle and lets the debuff expire.
+
+`Force Nova: Displacement` pushes back against anyone that has not yet moved inside the wave radius so using teleports or movement boosts will be critical to avoid taking extraneous damage.
+
+`Displaced Mines` are identical to normal except they become twice the normal size before they expire.
+
+`Displaced Mark of Chaos` teleports the afflicted player to a random place, but is otherwise identical.  Tanks should be certain of where they are running following a teleport to remain far away from the raid.
+
+`Displaced Aberration` casts [`Impactful Pulse`](http://www.wowhead.com/spell=160367) when it dies, knocking everyone away 100 yards.  It's important that we don't get knocked too close to active Branded Buddies during this time nor into existing `Mines`, so angling yourself relative tot he `Aberration` is critical.
+
+#### Intermission #1 (60% HP, 60 second duration)
+
+(2) types of adds spawn during this phase while the boss spends 60 seconds charging up his laz0rz (or whatever he does over there).
+
+(2) `Gorian Warmages` will appear that should be tanked by one tank each and held **at least 30 yards apart** to prevent the `Warmages` from buffing one another with their [`Dominance Aura`](http://www.wowhead.com/spell=174126).
+
+The `Warmages` will fixate on a random raid member and chain cast [`Nether Blast`](http://www.wowhead.com/spell=157769) dealing 65k damage to the targeted player as well as anyone within 5 yards.  Therefore, **fixated players should quickly move outside of the raid a few yards and remain stationary, preventing incidental `Nether Blast` damage.**
+
+The other add type is `Volatile Anomalies`, which will spawns every 12 seconds from one side of the room (where the boss is charging his laz0r).  These have standard threat and should be picked up by the **nearest tank and tanked on top of that tank's assigned `Warmage`.** While this **does** mean the `Anomalies` will be buffed by the `Aura` from the `Warmage`, it should allow for proper control and enable DPS to easily AE down the adds while still dealing solid damage to the current Warmage target.
+
+When an `Anomaly` dies, it deals 40k Arcane damage to the entire raid, so it is vital we **DO NOT kill all Anomalies simultaneously, but stagger their deaths somewhat instead.**
+
