@@ -257,7 +257,7 @@ Roughly in order of commonality (most to least):
 
 [`Expel Magic: Frost`](http://www.wowhead.com/spell=172747) -- Cast **at the location of the current tank**, this orb is massive and deals damage/slows anyone within it, dealing more damage the closer to the center the player is.
 
-**Management**: Tanks (and by extension melee) should run out immediately as soon as `Expel Magic: Frost` is cast to avoid the brunt up the slow (and thus damage).  Movement boosts will work well here.  Since the orb only lasts 20 seconds and thus we'll never have two active simultaneously, ideally we'll want to have **two distinct tanking locations** marked ahead of time that the tanks can alternate between when moving out of one Frost orb to another safe location.
+**Management**: Tanks (and by extension melee) should run out immediately as soon as `Expel Magic: Frost` is cast to avoid the brunt of the slow (and thus damage).  Movement boosts will work well here.  Since the orb only lasts 20 seconds and thus we'll never have two active simultaneously, ideally we'll want to have **two distinct tanking locations** marked ahead of time that the tanks can alternate between when moving out of one Frost orb to another safe location.
 
 [`Expel Magic: Fire`](http://www.wowhead.com/spell=162185) -- Places DoT on everyone in the raid that deals 15k damage per second for 10 seconds.  After the 10-second expiration ends, deals 80k damage to every **other** player within 5 yards of the afflicted player.  **This ability is dispelable.**
 
