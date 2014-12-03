@@ -394,3 +394,60 @@ The other add type is `Volatile Anomalies`, which will spawns every 12 seconds f
 
 When an `Anomaly` dies, it deals 40k Arcane damage to the entire raid, so it is vital we **DO NOT kill all Anomalies simultaneously, but stagger their deaths somewhat instead.**
 
+#### Phase 3 (60% - 25% HP)
+
+After the 60-second Intermission #1, the boss re-engages and has gained the `Fortification` modification for all his basic abilities.
+
+`Fortified Branded` is like normal, except the maximum jump distance is only reduced by **25%** after each jump (instead of 50%), giving us a jump/damage table as follows:
+
+[table=head]Stack|Time (sec)|Damage|Max Jump Distance
+1|4|74,000|200
+2|8|92,500|150
+3|12|111,000|113
+4|16|129,500|84
+5|20|148,000|63
+6|24|166,500|47
+7|28|185,000|36
+8|32|203,500|27
+9|36|222,000|20
+10|40|240,500|15[/table]
+
+**Management**: Mechanically this will be handled as we did for the very first standard `Branded`, just with more certainty (and longer delay) on the stack requirement before the Healer Buddy can move out and get rid of the buff entirely.
+
+We'll essentially want the Healer Buddy to move out to the opposite side of the room when he or she gains stack #5 or #6 (at most).  This ensures the jump distance is a maximum of 63 yards at that stack level, which can be accomplished with use of proper movement boosts.
+
+`Fortified Force Nova` occurs every 8 seconds over a 16 second period (including initially) for a total of 3 waves.  There is no pushback, but players may want to utilize personal cooldowns (or even raid cooldowns) to mitigate this damage.
+
+`Fortified Mines` last twice as long (two minutes) but are otherwise identical.
+
+`Fortified Mark of Chaos` roots the tank in place when applied.  It appears that some movement abilities work however (warlock teleport, heroic leap, lifegrip, etc), but likely the simplest method is to have the tank preemptively move far away from the raid (toward the non-Brand Buddy side as usual) before the ability is going to be cast (assuming our timers are accurate of course), then the offtank can taunt the boss back into position when the debuff is actually applied.
+
+`Fortified Aberration` simply has a lot more health and cannot be stunned.  We **may** be forced to focus DPS on these Aberration spawns to avoid getting multiple spawns simultaneously (as well as reduce overall damage taken to the raid).
+
+#### Intermission #2 (25% HP, 60 second duration)
+
+Identical to Intermission #1, except a single `Gorian Reaver` add also appears and must be tanked.  It uses a `Shockwave` that is a cone attack (of course) and thus it must be faced away from the raid by the current tank.  Furthermore, it also casts [`Kick to the Face`](http://www.wowhead.com/spell=158563) on the active tank, knocking the tank away and dropping threat.  The non-tank will need to be prepared to taunt or otherwise agro the `Reaver` when the second tank gets `Kicked`.
+
+#### Phase 4 (25% - dead)
+
+The final phase gives Mar'gok the `POwer of Replication`, which essentially causes every ability to duplicate itself to such a degree that properly handling the abilities seems futile.  This phase is **almost certainly** a hard DPS burn to kill the boss before he kills us.
+
+`Replicated Branded` creates two initial `Brands` when it first jumps, so everything is duplicated.  
+
+**Management**: The simplest method seems to be have an entirely second pair of Brand Buddies ready to go to deal with this second set, each consisting of one healer with high movement and one ranged DPS with damage reduction, so we have Brand Buddies (A) and Brand Buddies (B), each with a healer and a ranged DPS.
+
+When the first `Branded` is applied in Phase 4, the initial `Branded` target runs out to the 25-yard area away from the raid along with all (4) Brand Buddies.  Once in position, the (2) healers that are part of the Brand Buddies teams stack on top of the original `Branded` target, so that both Healers in each Brand Buddy team are afflicted by stack #2.
+
+Once each healer from each Buddy team is debuffed, the pairs break off from one another a few yards and stay stacked with each other as normal, jumping the debuff back and forth.
+
+After stack #4 lands on the Healers once again, they break off and run in away from the raid (and each other) the 25+ yards necessary to let the debuff drop.
+
+**Note:** It is worth testing another possible theory, which is whether the (2) healers can actually simultaneously pass their debuff jumps to one another.  **If** that's the case, then we needn't worry about having a second Brand Buddy team at all, and can simply perform the same actions as outlined above but with only the (2) original Brand Buddy players involved.  It will require twice as much healing, but that shouldn't be a major concern.
+
+When `Replicated Force Nova` deals damage to a player, it also deals damage to any other players within 4 yards of that initial player.  This will simply force the entire raid to spread around the boss in a circle to avoid AE radius damage hits.
+
+`Replicated Mines` causes expiring mines to create two **extra** mines, so again there's no point in dealing with these and they should be avoided in this phase it seems.
+
+`Replicated Mark of Chaos` creates 8 orbs around the tank that move in a straight line and deal damage to anyone they touch.  Avoid them as normal.
+
+`Replicated Aberration` spawn `Arcane Remnants` when they die, but I am unable to determine what these little adds do (if anything).  Presumably they will deal pulse damage to the raid while active, similar to the parent add.
