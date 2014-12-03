@@ -307,11 +307,12 @@ Mar'gok has approximately (4) Phases and (2) Intermissions, so I'll just briefly
 
 This is the Phase where we see all the Normal versions of his basic abilities.
 
-Mar'gok casts [`Arcane Wrath'] which applies the [`Branded`](http://www.wowhead.com/spell=156225) debuff to a random raid member and is easily the most interesting and unique ability in the fight.  After 4 seconds, `Branded` will expire and deal ~74k damage to the afflicted player.  The `Branded` debuff will then **jump** to the nearest player within 200 yards and apply `Branded` to that new player, but with an additional stack of the debuff.
+Mar'gok casts [`Arcane Wrath`](http://www.wowhead.com/spell=156238) which applies the [`Branded`](http://www.wowhead.com/spell=156225) debuff to a random raid member and is easily the most interesting and unique ability in the fight.  After 4 seconds, `Branded` will expire and deal ~74k damage to the afflicted player.  The `Branded` debuff will then **jump** to the nearest player within 200 yards and apply `Branded` to that new player, but with an additional stack of the debuff.
 
 Each time `Branded` jumps and gains a stack, two things occur:
 
 A) The damage dealt upon expiration is **increased** by 25%.
+
 B) The distance the debuff will search for a new jump target is reduced by 50%.
 
 Therefore, we can illustrate the basic pattern of standard `Branded` damage and jump distances as follows:
