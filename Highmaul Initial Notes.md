@@ -200,3 +200,97 @@ If the bosses are moved ~15+ yards apart, they will begin to gain increasing has
 
 * When Phemos gains 33 Energy and uses Whirlwind, then obviously the Pol tank will need to be out of range of that.
 * When Phemos gains 100 Energy and uses his weapon throw, then the Phemos tank will need to have pulled Phemos away into the corner.  We could technically move Pol with Phemos during this setup period for Phemos' weapon throw, but it seems more hassle then it's worth.
+
+### Ko'ragh
+
+This fight focuses on dealing with the variety of magical attacks Ko'ragh uses on the raid while managing the ever-increasing number of [`Overflowing Energy`](http://www.wowhead.com/spell=161576) bombs that drop from above and must be soaked by select individuals who are buffed with the massive [`Nullification Barrier`](http://www.wowhead.com/spell=156803) absorb shield.
+
+#### Managing Nullification Barrier
+
+The boss will generally have a `Nullification Barrier` active on himself throughout most of the fight, which **absorbs incoming magical damage** (around 11 million for 23 people).  While `Barrier` is active, the boss does ever-increasing damage due to the stacking [`Breaker's Strength`](http://www.wowhead.com/spell=162569) buff.  Once the `Barrier` is broken, `Breaker's Strength` drops off the boss/is reset and Ko'ragh moves to the center of the room and begins channeling for 20 seconds to reapply his lost `Nullification Barrier`.
+
+During the 20-second recharge period while Ko'ragh is in the middle, the **first player only** to set foot into the center with Ko'ragh will gain [`Nullification Barrier`](http://www.wowhead.com/spell=156803) for him or herself but will also suffer from heavy damage per second (and reduced incoming healing) from [`Caustic Energy`](http://www.wowhead.com/spell=161242).  `Caustic Energy` deals 45k per second and reduces healing by 35% for Heroic.  Perhaps most critically, **damage from `Caustic Energy` IS NOT reduced by immunities or damage reduction cooldowns.**  Effectively this means that the only "advantage" a particular individual could gain while standing in the `Caustic Energy` is if he or she received more incoming healing which I don't know if any classes/specs have innately any longer(?).
+
+All healing done to the `Caustic Energy` absorbing player will be applied to his or her total absorb shield from `Nullification Barrier`.  If we assume we can maintain a player for the full 20-second duration, that equates to a total damage taken of:
+
+```
+45000/sec * 20 sec = 900,000 damage
+```
+
+Since our healing is reduced by 35% on the target, the actual healing requirement is:
+
+```
+healing_required = 900000 / (1 - 0.35)
+healing_required = ~1.38 million
+1.38m healing / 20 sec = ~69k healing per second
+```
+
+To reiterate the process:
+
+1. We break the `Nullification Barrier` on Ko'ragh by dealing enough magical damage to him.
+2. Just before the `Barrier` is broken, the entire raid moves out of the center of the room so when the boss jumps to the middle he is alone.
+3. A predetermined individual player steps into the central shield where the boss is channeling and gains `Caustic Energy` while also building up his or her personal `Nullification Barrier`.
+4. 2 or 3 assigned healers will spam the `Caustic Energy` target to keep the player alive while any extraneous healers throw extra heals on the `Caustic` player as they are able to do so.
+5. The `Caustic` player receives absorption shielding for each point of healing done during this 20 second period, though the ratio of incoming healing to generated absorption is unknown (but seems to be around 10 point of absorb for every 1 point of healing).
+6. After the 20-second `Nullification Barrier` recast is complete, the boss resumes his normal activities and attacks the tanks once again.
+7. Meanwhile, the newly processed `Caustic Energy` soaker has a massive `Nullification Barrier` of his or her own to use while soaking the primary "soft-enrage" mechanic: [`Overflowing Energy`](http://www.wowhead.com/spell=161612)
+
+### Overflowing Energy bombs
+
+Throughout the fight, small green circles will appear in random locations around the room that indicate where an `Overflowing Energy` bomb will drop after a few seconds.  Mechanically we've seen similar abilities many times, but the most obvious comparison are the [`Kinetic Bombs`](http://www.wowhead.com/spell=72053) from the Blood Prince Council in ICC, which just like the `Overflowing Energy` bombs, required players to stand underneath them when they land to prevent a worse effect from happening to the raid as a whole.
+
+In this case, standing **inside** `Overflowing Energy` deals around 1.5 million damage to that individual and **IS NOT REDUCED BY IMMUNITIES OR DAMAGE REDUCTIONS.**  If no player is standing inside an [`Overflowing Energy`](http://www.wowhead.com/spell=173029) when it lands, it instead deals around 68k (?) damage to the entire raid (Note: The actual raid damage dealt is unconfirmed, as the mined spell data is very mixed, but the best guess is ~68k for Heroic and likely upwards of 100k for Mythic.)
+
+Initially only (1) `Overflowing Energy` bomb will spawn at a time, but as the fight progresses, soon more and more bombs will appear simultaneously.  Since the only method for **soaking** a bomb is to have a player with an active `Nullification Barrier` inside, the entire goal of this mechanic is to push through the boss' `Barrier` quickly, create a new player-bound `Barrier` of our own, and repeat this process rapidly, creating more and more raid members capable of soaking `Overflowing Energy`.
+
+### Expel Magic Abilities
+
+While Ko'ragh is doing his normal stuff, he'll cast a variety of Expel Magic abilities.  As far as I can tell, these abilities **do not** seem to have a rotational order, but instead seem to have individual "soft cooldowns" whereby some abilities are cast far from frequently than others.
+
+Roughly in order of commonality (most to least):
+
+[`Expel Magic: Arcane`](http://www.wowhead.com/spell=162186) -- Cast solely on the current Ko'ragh tank and lasts 10 seconds, creating small explosions where the tank was standing 1.5 seconds prior, dealing heavy arcane damage.  Also debuffs the tank, increasing Physical damage taken by 100%.
+
+**Management**: The offtank should taunt the boss immediately so the afflicted tank with `Expel Magic: Arcane` can begin running away from his or her explosions.  Since the trigger period for the explosion is only 1.5 seconds, the tank can choose to either run in a single line pattern out toward and along the walls, OR create a smaller circular pattern that is large enough to prevent looping back on the created explosions.
+
+[`Expel Magic: Frost`](http://www.wowhead.com/spell=172747) -- Cast **at the location of the current tank**, this orb is massive and deals damage/slows anyone within it, dealing more damage the closer to the center the player is.
+
+**Management**: Tanks (and by extension melee) should run out immediately as soon as `Expel Magic: Frost` is cast to avoid the brunt up the slow (and thus damage).  Movement boosts will work well here.  Since the orb only lasts 20 seconds and thus we'll never have two active simultaneously, ideally we'll want to have **two distinct tanking locations** marked ahead of time that the tanks can alternate between when moving out of one Frost orb to another safe location.
+
+[`Expel Magic: Fire`](http://www.wowhead.com/spell=162185) -- Places DoT on everyone in the raid that deals 15k damage per second for 10 seconds.  After the 10-second expiration ends, deals 80k damage to every **other** player within 5 yards of the afflicted player.  **This ability is dispelable.**
+
+**Management**: It **appears** that since this is dispelable and because the spell data has two uniquely worded phrases based on **how** the buff is removed, I suspect the idea is that manually dispelling the debuff causes another standard damage tick 5 yards around the player (so 15k damage within 5 yards), while allowing the DoT to **expire** after 10 seconds without dispel causes the much larger 80k damage within 5 yards.
+
+Note the wording on these two spell data phrases:
+
+> Inflicts 15000 Fire damage to nearby allies **on removal**.
+
+> When Expel Magic: Fire **expires**, it inflicts 76000 to 84000 Fire damage to all allies within 5 yards.
+
+I've emphasized the important parts, but I believe that supports the theory.  If that is the case, then the ideal management strategy is:
+
+1. `Fire` is applied to the entire raid.
+2. Mass dispel/personal dispels are used primarily on melee DPS and tanks to allow them to remain in range and attacking the boss.
+3. Meanwhile, all ranged DPS and healers spread out around the room 5+ yards apart and allow the debuff to expire naturally after 10 seconds.
+4. Explosions occur but should not hit anyone if spreading properly occurred .
+
+[`Expel Magic: Shadow`](http://www.wowhead.com/spell=162184) -- Seems approximately as common as `Expel Magic: Fire`, but this final ability debuffs the entire raid once again, creating a healing absorb shield of about 140k.
+
+**Management**: Nothing fancy here, we've seen this mechanic many times in the past.  Ideally we'll want to rotate 1 or 2 healing cooldowns for each `Shadow` cast throughout the fight, so we always have a good way to handle it.  We'll come up with the rotation before the pull, but ideal spells are Revival, Tranquility, Healing Tide Totem, Amplify Magic, etc.  Depending on the other abilities that may be happening at the time, we **may** wish to call a raid-stack in melee when this debuff is applied, to allow us to quickly push out the required healing.
+
+### Suppression Fields & Volatile Anomalies
+
+Throughout the fight, the boss will create a [`Suppression Field`](http://www.wowhead.com/spell=161328) at the feet of a random ranged player.  As expected, standing in this field deals damage but also silences the player.  **Generally, while a ranged player or healer is standing still, he or she should try to be standing JUST OUTSIDE an existing `Suppression Field`, such that a future `Field` on that player will overlap with the existing one and use up less real estate around the room.**
+
+Other than limiting space, `Suppression Fields` have a second purpose for the tanks during the `Recharge` phase where the boss is in the center for 20 seconds applying his `Nullification Barrier` once again.
+
+During this period, `Volatile Anomaly` adds will spawn near the boss and should be picked up by tanks and **moved inside a `Suppression Field` before dying.** By keeping the adds in the `Field`, we prevent them from casting [`Destabilize`](http://www.wowhead.com/spell=163466) when they die, which would **normally** deal 53k damage to the raid when an `Anomaly` dies.  Since it should die within a `Field` however, it will be silenced and unable to cast that on death.
+
+`Anomalies` SEEM to have standard threat mechanics, but they spawn slowly throughout the 20-second recharge phase (in pairs), so it will be ideal to use threat transfer mechanics or ranged pickups (Monk statue, shield throw, taunt, etc) to bring newly spawned adds to the tank positions.  Since a tank that is inside a `Field` is ALSO silenced of course, tanks may need to alternate stepping into and out of the `Field` to get new adds as their existing ones die.
+
+**Another** possibility, if we can handle the damage on the tank, is to ignore the adds during the 20-second `Recharge` phase and just let them build up on one specific tank.  Once the phase is over and all the adds are spawned, we **then** have the add tank move into a `Field` and call for burst AE damage to take the adds down quickly.  This method is the simplest, but relies on two unknown caveats:
+
+A) Whether the tank can survive the damage of all those adds beating on him for that long.
+B) Whether the boss will cast a new `Expel Magic: Arcane` on the **other** tank that is dealing with the boss too quickly after the `Recharge` phase ends, thus requiring a tank swap before the add tank is done dealing with said adds.
+
+I'd prefer to try the second method as it will allow us to spend our `Recharge` phase period dealing heavy damage to the boss while no `Barrier` is active, but we'll need to test those unknown caveats to see if it's viable.
